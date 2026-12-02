@@ -376,7 +376,7 @@ Tej operacji nie można cofnąć.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="724"/>
       <source>Parental Level</source>
-      <translation>Poziom Rodzicielski</translation>
+      <translation>Kontrola rodzicielska</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="726"/>
@@ -454,7 +454,7 @@ Tej operacji nie można cofnąć.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="605"/>
       <source>Unknown</source>
-      <translation>Nieznany</translation>
+      <translation>Nieznana</translation>
     </message>
   </context>
   <context>
@@ -2346,7 +2346,7 @@ Sprawdź dziennik, aby uzyskać szczegóły.</translation>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="56"/>
       <source>Parental Level</source>
-      <translation>Poziom Rodzicielski</translation>
+      <translation>Kontrola rodzicielska</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="57"/>
@@ -2361,7 +2361,7 @@ Sprawdź dziennik, aby uzyskać szczegóły.</translation>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="93"/>
       <source>Game Patch</source>
-      <translation>Łatka Gry</translation>
+      <translation>Gra (aktualizacja)</translation>
     </message>
   </context>
   <context>
