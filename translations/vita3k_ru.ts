@@ -644,12 +644,12 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="502"/>
       <source>Keyboard Mapping</source>
-      <translation type="unfinished"/>
+      <translation>Привязка клавиш клавиатуры</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="505"/>
       <source>Map your keyboard to Vita controls. Left-click a field to capture a key, press Escape to cancel, and right-click a keyboard binding to clear it.</source>
-      <translation type="unfinished"/>
+      <translation>Привяжите клавиатуру к кнопкам Vita. Нажмите левой кнопкой мыши по полю для захвата клавиши, нажмите Escape для отмены. Нажмите правой кнопкой мыши для очистки привязки.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="511"/>
@@ -672,7 +672,7 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="603"/>
       <source>Keyboard-only emulator actions.</source>
-      <translation type="unfinished"/>
+      <translation>Действия эмулятора только для клавиатуры.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="636"/>
@@ -723,7 +723,7 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="670"/>
       <source>Bindings</source>
-      <translation type="unfinished"/>
+      <translation>Привязки</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="671"/>
@@ -733,7 +733,7 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="677"/>
       <source>Reset Mapping</source>
-      <translation type="unfinished"/>
+      <translation>Сбросить сопоставление</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="695"/>
@@ -813,7 +813,7 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="753"/>
       <source>Analog Stick Multiplier:</source>
-      <translation type="unfinished"/>
+      <translation>Множитель аналогового стика:</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="763"/>
@@ -837,7 +837,7 @@ Not Connected</source>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="973"/>
       <source>This key cannot be mapped on the current platform.</source>
-      <translation type="unfinished"/>
+      <translation>Эта клавиша не может быть привязана на текущей платформе.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="977"/>
@@ -858,7 +858,8 @@ Not Connected</source>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="1105"/>
       <source>Controller Port %1
 %2</source>
-      <translation type="unfinished"/>
+      <translation>Порт контроллера %1
+%2</translation>
     </message>
   </context>
   <context>
@@ -1217,7 +1218,7 @@ Any unsaved progress will be lost!</source>
     <message>
       <location filename="../vita3k/gui-qt/src/game_window.cpp" line="435"/>
       <source>Don&apos;t show this again</source>
-      <translation type="unfinished"/>
+      <translation>Не показывать снова</translation>
     </message>
   </context>
   <context>
@@ -1638,7 +1639,7 @@ Any unsaved progress will be lost!</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="229"/>
       <source>Don&apos;t show this again</source>
-      <translation type="unfinished"/>
+      <translation>Не показывать снова</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="741"/>
@@ -1685,7 +1686,7 @@ Any unsaved progress will be lost!</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="939"/>
       <source>%1 (%2) | Loading...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Загрузка...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="982"/>
@@ -1707,7 +1708,7 @@ Does your GPU support at least OpenGL 4.4?</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="996"/>
       <source>%1 (%2) | Initializing...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Инициализация...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1001"/>
@@ -1717,7 +1718,7 @@ Does your GPU support at least OpenGL 4.4?</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1005"/>
       <source>%1 (%2) | Loading modules...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Загрузка модулей...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1010"/>
@@ -1727,7 +1728,7 @@ Does your GPU support at least OpenGL 4.4?</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1040"/>
       <source>%1 (%2) | Please wait, loading...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) |, Пожалуйста, подождите, загрузка...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1117"/>
