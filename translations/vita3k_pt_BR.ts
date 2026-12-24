@@ -139,7 +139,7 @@ Essa ação não pode ser desfeita.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="250"/>
       <source>Copy Test Environment Summary</source>
-      <translation type="unfinished"/>
+      <translation>Copiar Resumo do Ambiente de Teste</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="276"/>
@@ -381,7 +381,7 @@ Essa ação não pode ser desfeita.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="726"/>
       <source>Size on Disk</source>
-      <translation type="unfinished"/>
+      <translation>Tamanho no Disco</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_context_menu.cpp" line="727"/>
@@ -399,22 +399,22 @@ Essa ação não pode ser desfeita.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="437"/>
       <source>Calculating...</source>
-      <translation type="unfinished"/>
+      <translation>Calculando...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="536"/>
       <source>Icon Crop</source>
-      <translation type="unfinished"/>
+      <translation>Ícone Recortar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="537"/>
       <source>Square</source>
-      <translation type="unfinished"/>
+      <translation>Square</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="538"/>
       <source>Circle</source>
-      <translation type="unfinished"/>
+      <translation>Circle</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/apps_list_table.cpp" line="598"/>
@@ -751,12 +751,12 @@ Não conectado</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="708"/>
       <source>L1</source>
-      <translation type="unfinished"/>
+      <translation>L1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="710"/>
       <source>R1</source>
-      <translation type="unfinished"/>
+      <translation>R1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="719"/>
@@ -811,12 +811,12 @@ Não conectado</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="751"/>
       <source>Shared Controller Settings</source>
-      <translation type="unfinished"/>
+      <translation>Configurações Compartilhadas do Controle</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="753"/>
       <source>Analog Stick Multiplier:</source>
-      <translation type="unfinished"/>
+      <translation>Multiplicador do Analógico:</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="763"/>
@@ -830,17 +830,17 @@ Não conectado</translation>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="1194"/>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="1207"/>
       <source>Capturing...(%1)</source>
-      <translation type="unfinished"/>
+      <translation>Capturando...(%1)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="972"/>
       <source>Unsupported Key</source>
-      <translation type="unfinished"/>
+      <translation>Tecla não suportada</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="973"/>
       <source>This key cannot be mapped on the current platform.</source>
-      <translation type="unfinished"/>
+      <translation>Esta tecla não pode ser mapeada na plataforma atual.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="977"/>
@@ -855,13 +855,14 @@ Não conectado</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="1104"/>
       <source>Connected to %1. Use Bindings to remap controls or Settings for shared controller options.</source>
-      <translation type="unfinished"/>
+      <translation>Conectado a %1. Use Mapeamentos para remapear os controles ou Configurações para opções de controle compartilhado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="1105"/>
       <source>Controller Port %1
 %2</source>
-      <translation type="unfinished"/>
+      <translation>Porta do Controle %1
+%2</translation>
     </message>
   </context>
   <context>
@@ -1178,14 +1179,16 @@ Versão: %1</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/firmware_install_dialog.cpp" line="141"/>
       <source>Could Not Delete Firmware</source>
-      <translation type="unfinished"/>
+      <translation>Não foi possível excluir o Firmware</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/firmware_install_dialog.cpp" line="142"/>
       <source>The firmware file could not be deleted. It may still be open in another program:
 
 %1</source>
-      <translation type="unfinished"/>
+      <translation>O arquivo do firmware não pôde ser excluído. Ele pode estar aberto em outro programa:
+
+%1</translation>
     </message>
   </context>
   <context>
@@ -1206,19 +1209,21 @@ Versão: %1</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/game_window.cpp" line="429"/>
       <source>Exit App?</source>
-      <translation type="unfinished"/>
+      <translation>Sair do aplicativo?</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/game_window.cpp" line="430"/>
       <source>Do you really want to exit the app?
 
 Any unsaved progress will be lost!</source>
-      <translation type="unfinished"/>
+      <translation>Você realmente deseja sair do aplicativo?
+
+Qualquer progresso não salvo será perdido!</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/game_window.cpp" line="435"/>
       <source>Don&apos;t show this again</source>
-      <translation type="unfinished"/>
+      <translation>Não mostrar novamente</translation>
     </message>
   </context>
   <context>
@@ -1335,22 +1340,22 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/log_widget.cpp" line="595"/>
       <source>Find in log...</source>
-      <translation type="unfinished"/>
+      <translation>Encontre no registro...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/log_widget.cpp" line="597"/>
       <source>Find Previous</source>
-      <translation type="unfinished"/>
+      <translation>Voltar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/log_widget.cpp" line="598"/>
       <source>Find Next</source>
-      <translation type="unfinished"/>
+      <translation>Próximo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/log_widget.cpp" line="599"/>
       <source>Close Search</source>
-      <translation type="unfinished"/>
+      <translation>Fechar Pesquisa</translation>
     </message>
   </context>
   <context>
@@ -1465,7 +1470,7 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="216"/>
       <source>Install Archive (.zip / .vpk / .vci)</source>
-      <translation type="unfinished"/>
+      <translation>Instalar arquivo (.zip / .vpk / .vci)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="221"/>
@@ -1487,7 +1492,7 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="247"/>
       <source>Vita Themes</source>
-      <translation type="unfinished"/>
+      <translation>Temas para PS Vita</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="252"/>
@@ -1507,7 +1512,7 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="267"/>
       <source>Graphics</source>
-      <translation type="unfinished"/>
+      <translation>Graphics</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="272"/>
@@ -1532,7 +1537,7 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="292"/>
       <source>Interface</source>
-      <translation type="unfinished"/>
+      <translation>Interface</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.ui" line="297"/>
@@ -1626,19 +1631,21 @@ A chave pode ser inválida.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="224"/>
       <source>Exit App?</source>
-      <translation type="unfinished"/>
+      <translation>Sair do aplicativo?</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="225"/>
       <source>An app is still running. Do you really want to exit?
 
 Any unsaved progress will be lost!</source>
-      <translation type="unfinished"/>
+      <translation>Um aplicativo ainda está em execução. Você realmente deseja sair?
+
+Qualquer progresso não salvo será perdido!</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="229"/>
       <source>Don&apos;t show this again</source>
-      <translation type="unfinished"/>
+      <translation>Não mostrar novamente</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="741"/>
@@ -1684,7 +1691,7 @@ Todo progresso não salvo será perdido!</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="939"/>
       <source>%1 (%2) | Loading...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Carregando...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="982"/>
@@ -1706,7 +1713,7 @@ Sua GPU suporta pelo menos OpenGL 4.4?</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="996"/>
       <source>%1 (%2) | Initializing...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Inicializando...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1001"/>
@@ -1716,7 +1723,7 @@ Sua GPU suporta pelo menos OpenGL 4.4?</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1005"/>
       <source>%1 (%2) | Loading modules...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Carregando módulos...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1010"/>
@@ -1726,7 +1733,7 @@ Sua GPU suporta pelo menos OpenGL 4.4?</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1040"/>
       <source>%1 (%2) | Please wait, loading...</source>
-      <translation type="unfinished"/>
+      <translation>%1 (%2) | Aguarde, carregando...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1117"/>
@@ -1756,7 +1763,7 @@ Sua GPU suporta pelo menos OpenGL 4.4?</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1128"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>Cancel</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1130"/>
@@ -1778,7 +1785,7 @@ Jogos podem falhar ao iniciar ou não renderizar corretamente até que eles este
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1151"/>
       <source>Running with Administrator Privileges</source>
-      <translation type="unfinished"/>
+      <translation>Executando com privilégios de administrador</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1152"/>
@@ -1786,17 +1793,20 @@ Jogos podem falhar ao iniciar ou não renderizar corretamente até que eles este
 
 This can create files owned by the wrong user and cause permission problems later.
 Please close Vita3K and relaunch it without elevated privileges.</source>
-      <translation type="unfinished"/>
+      <translation>O Vita3K está sendo executado com privilégios de administrador ou root.
+
+Isso pode criar arquivos pertencentes ao usuário incorreto e causar problemas de permissão posteriormente.
+Feche o Vita3K e reinicie-o sem privilégios elevados.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1165"/>
       <source>Continue</source>
-      <translation type="unfinished"/>
+      <translation>Continue</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1166"/>
       <source>Exit</source>
-      <translation type="unfinished"/>
+      <translation>Sair</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1199"/>
@@ -1827,13 +1837,13 @@ Please close Vita3K and relaunch it without elevated privileges.</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1446"/>
       <source>Open ELF Dumps Path</source>
-      <translation type="unfinished"/>
+      <translation>Abrir Caminho dos Dumps ELF</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1484"/>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1485"/>
       <source>Icon Size</source>
-      <translation type="unfinished"/>
+      <translation>Tamanho do Ícone</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="1833"/>
@@ -1890,12 +1900,12 @@ Please close Vita3K and relaunch it without elevated privileges.</source>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="2081"/>
       <source>UPDATE AVAILABLE</source>
-      <translation type="unfinished"/>
+      <translation>ATUALIZAÇÃO DISPONÍVEL</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="2084"/>
       <source>Click to review the latest Vita3K release information.</source>
-      <translation type="unfinished"/>
+      <translation>Clique para visualizar as informações mais recentes sobre a versão do Vita3K.</translation>
     </message>
   </context>
   <context>
@@ -1910,30 +1920,31 @@ Please close Vita3K and relaunch it without elevated privileges.</source>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="114"/>
       <source>Select Package And Optional License</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar pacote e licença opcional</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="116"/>
       <source>PlayStation Vita package or license (*.pkg *.bin *.rif);;PlayStation Store Downloaded Package (*.pkg);;PlayStation Vita software license file (*.bin *.rif)</source>
-      <translation type="unfinished"/>
+      <translation>Pacote ou licença para PlayStation Vita (*.pkg, *.bin, *.rif);;Pacote baixado da PlayStation Store (*.pkg);;Arquivo de licença de software para PlayStation Vita (*.bin, *.rif)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="127"/>
       <source>Invalid Selection</source>
-      <translation type="unfinished"/>
+      <translation>Seleção inválida</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="176"/>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="217"/>
       <source>Invalid License File</source>
-      <translation type="unfinished"/>
+      <translation>Arquivo de licença inválido</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="177"/>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="218"/>
       <source>Failed to read the selected license file.
 The file may be corrupted.</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao ler o arquivo de licença selecionado.
+O arquivo pode estar corrompido.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="189"/>
@@ -2033,14 +2044,16 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="341"/>
       <source>Could Not Delete Files</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao excluir arquivos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="342"/>
       <source>The following files could not be deleted. They may still be open in another program:
 
 %1</source>
-      <translation type="unfinished"/>
+      <translation>Os seguintes arquivos não puderam ser excluídos. Eles podem estar abertos em outro programa:
+
+%1</translation>
     </message>
   </context>
   <context>
@@ -2093,17 +2106,17 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="91"/>
       <source>Unknown Content</source>
-      <translation type="unfinished"/>
+      <translation>Conteúdo desconhecido</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="105"/>
       <source>Installed</source>
-      <translation type="unfinished"/>
+      <translation>Instalado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="105"/>
       <source>Failed</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="141"/>
@@ -2113,22 +2126,22 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="338"/>
       <source>Archive %1 of %2</source>
-      <translation type="unfinished"/>
+      <translation>Arquivo %1 de %2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="345"/>
       <source>Content %1 of %2</source>
-      <translation type="unfinished"/>
+      <translation>Conteúdo %1 de %2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/archive_install_dialog.cpp" line="352"/>
       <source>%1% complete</source>
-      <translation type="unfinished"/>
+      <translation>%1% concluído</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="122"/>
       <source>Capturing...(%1)</source>
-      <translation type="unfinished"/>
+      <translation>Capturando...(%1)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="141"/>
@@ -2153,112 +2166,112 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="198"/>
       <source>L2</source>
-      <translation type="unfinished"/>
+      <translation>L2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="199"/>
       <source>L3</source>
-      <translation type="unfinished"/>
+      <translation>L3</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="200"/>
       <source>R3</source>
-      <translation type="unfinished"/>
+      <translation>R3</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="201"/>
       <source>R2</source>
-      <translation type="unfinished"/>
+      <translation>R2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="447"/>
       <source>D-Pad</source>
-      <translation type="unfinished"/>
+      <translation>D-Pad ou Direcional Digital</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="449"/>
       <source>Left Stick</source>
-      <translation type="unfinished"/>
+      <translation>Analógico Esquerdo: Cima</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="458"/>
       <source>L1</source>
-      <translation type="unfinished"/>
+      <translation>L1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="460"/>
       <source>R1</source>
-      <translation type="unfinished"/>
+      <translation>R1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="471"/>
       <source>PS Button</source>
-      <translation type="unfinished"/>
+      <translation>Botão PS</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="473"/>
       <source>Select</source>
-      <translation type="unfinished"/>
+      <translation>Select</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="474"/>
       <source>Start</source>
-      <translation type="unfinished"/>
+      <translation>Start</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="476"/>
       <source>PS TV Mode</source>
-      <translation type="unfinished"/>
+      <translation>Modo PlayStation TV</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="482"/>
       <source>Face Buttons</source>
-      <translation type="unfinished"/>
+      <translation>Botões Frontais</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="484"/>
       <source>Triangle</source>
-      <translation type="unfinished"/>
+      <translation>Triangle</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="485"/>
       <source>Cross</source>
-      <translation type="unfinished"/>
+      <translation>Cruz</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="486"/>
       <source>Square</source>
-      <translation type="unfinished"/>
+      <translation>Square</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="487"/>
       <source>Circle</source>
-      <translation type="unfinished"/>
+      <translation>Circle</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/controls_dialog.cpp" line="488"/>
       <source>Right Stick</source>
-      <translation type="unfinished"/>
+      <translation>Analógico Direito: Cima</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="71"/>
       <source>Only .pkg, .bin, and .rif files can be selected here.</source>
-      <translation type="unfinished"/>
+      <translation>Apenas arquivos .pkg, .bin e .rif podem ser selecionados aqui.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="78"/>
       <source>Select one .pkg file to install.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione um arquivo .pkg para instalar.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="79"/>
       <source>Select only one .pkg file at a time.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione apenas um arquivo .pkg por vez.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/pkg_install_dialog.cpp" line="84"/>
       <source>Select at most one license file (.bin or .rif) per package install.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione no máximo um arquivo de licença (.bin ou .rif) por instalação de pacote.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/trophy_collection_dialog.cpp" line="424"/>
@@ -2283,17 +2296,17 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="66"/>
       <source>Lockscreen</source>
-      <translation type="unfinished"/>
+      <translation>Tela de bloqueio</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="67"/>
       <source>Home</source>
-      <translation type="unfinished"/>
+      <translation>Home</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/welcome_dialog.cpp" line="136"/>
       <source>Download Firmware: %1</source>
-      <translation type="unfinished"/>
+      <translation>Baixar Firmware: %1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="49"/>
@@ -2333,22 +2346,22 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="56"/>
       <source>Parental Level</source>
-      <translation type="unfinished"/>
+      <translation>Nível Parental</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="57"/>
       <source>Size on Disk</source>
-      <translation type="unfinished"/>
+      <translation>Tamanho no Disco</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="91"/>
       <source>Game Digital Application</source>
-      <translation type="unfinished"/>
+      <translation>Aplicação de Jogo Digital</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/include/gui-qt/apps_list_columns.h" line="93"/>
       <source>Game Patch</source>
-      <translation type="unfinished"/>
+      <translation>Patch do Jogo</translation>
     </message>
   </context>
   <context>
@@ -2356,7 +2369,7 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="114"/>
       <source>Search fonts...</source>
-      <translation type="unfinished"/>
+      <translation>Pesquisar fontes...</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="149"/>
@@ -2383,17 +2396,17 @@ Verifique o log para mais detalhes.</translation>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="399"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1033"/>
       <source>Theme music volume: %1%</source>
-      <translation type="unfinished"/>
+      <translation>Volume da música do tema: %1%</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="419"/>
       <source>Check</source>
-      <translation type="unfinished"/>
+      <translation>Verificar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="420"/>
       <source>Don&apos;t Check</source>
-      <translation type="unfinished"/>
+      <translation>Não verificar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="438"/>
@@ -2642,27 +2655,27 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="963"/>
       <source>Failed to switch the emulator storage folder.</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao alterar a pasta de armazenamento do emulador.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="976"/>
       <source>Timeout Attempts: %1 attempts</source>
-      <translation type="unfinished"/>
+      <translation>Tentativas de Reconexão: %1 tentativas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="978"/>
       <source>Timeout Sleep: %1 ms</source>
-      <translation type="unfinished"/>
+      <translation>Atraso de Reconexão: %1 ms</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="980"/>
       <source>Read End Attempts: %1 attempts</source>
-      <translation type="unfinished"/>
+      <translation>Tentativas de Leitura: %1 tentativas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="982"/>
       <source>Read End Sleep: %1 ms</source>
-      <translation type="unfinished"/>
+      <translation>Tempo de Espera para Leitura: %1 ms</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1075"/>
@@ -2734,258 +2747,258 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1191"/>
       <source>Automatic</source>
-      <translation type="unfinished"/>
+      <translation>Automatic</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1192"/>
       <source>Auto &amp; Manual</source>
-      <translation type="unfinished"/>
+      <translation>Automático e Manual</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1193"/>
       <source>Manual</source>
-      <translation type="unfinished"/>
+      <translation>Manual</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1195"/>
       <source>Enable CPU Optimizations</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Otimizações de CPU</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1197"/>
       <source>Backend Renderer</source>
-      <translation type="unfinished"/>
+      <translation>Backend de Renderização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1198"/>
       <source>Rendering Accuracy</source>
-      <translation type="unfinished"/>
+      <translation>Precisão de Renderização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1199"/>
       <source>V-Sync</source>
-      <translation type="unfinished"/>
+      <translation>V-Sync</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1200"/>
       <source>Disable Surface Sync</source>
-      <translation type="unfinished"/>
+      <translation>Desativar Sincronização de Superfície</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1201"/>
       <source>Asynchronous Pipeline Compilation</source>
-      <translation type="unfinished"/>
+      <translation>Compilação Assíncrona de Pipeline</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1202"/>
       <source>Memory Mapping</source>
-      <translation type="unfinished"/>
+      <translation>Mapeamento de Memória</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1203"/>
       <source>Screen Filter</source>
-      <translation type="unfinished"/>
+      <translation>Filtro de Tela</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1204"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1205"/>
       <source>Graphics Device</source>
-      <translation type="unfinished"/>
+      <translation>Dispositivo Gráfico</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1206"/>
       <source>Internal Resolution Upscaling</source>
-      <translation type="unfinished"/>
+      <translation>Upscaling de Resolução Interna</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1207"/>
       <source>Anisotropic Filtering</source>
-      <translation type="unfinished"/>
+      <translation>Filtragem Anisotrópica</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1208"/>
       <source>Export Textures</source>
-      <translation type="unfinished"/>
+      <translation>Exportar Texturas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1209"/>
       <source>Import Textures</source>
-      <translation type="unfinished"/>
+      <translation>Importar Texturas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1210"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1211"/>
       <source>Texture Exporting Format</source>
-      <translation type="unfinished"/>
+      <translation>Formato de Exportação de Texturas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1212"/>
       <source>Enable Shader Cache</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Cache de Shaders</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1213"/>
       <source>Use SPIR-V Shader</source>
-      <translation type="unfinished"/>
+      <translation>Use shader SPIR-V</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1214"/>
       <source>FPS Hack</source>
-      <translation type="unfinished"/>
+      <translation>Hack de FPS</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1216"/>
       <source>Audio Backend</source>
-      <translation type="unfinished"/>
+      <translation>Backend de Áudio</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1217"/>
       <source>Volume</source>
-      <translation type="unfinished"/>
+      <translation>Volume</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1218"/>
       <source>Enable Vita Theme Background Music</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Música de Fundo do Tema Vita</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1219"/>
       <source>Theme Music Volume</source>
-      <translation type="unfinished"/>
+      <translation>Volume da Música do Tema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1220"/>
       <source>Enable NGS Support</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Suporte a NGS</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1222"/>
       <source>Front Camera Source</source>
-      <translation type="unfinished"/>
+      <translation>Fonte da Câmera Frontal</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1223"/>
       <source>Back Camera Source</source>
-      <translation type="unfinished"/>
+      <translation>Câmera Traseira: Fonte</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1225"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1226"/>
       <source>Enter Button Assignment</source>
-      <translation type="unfinished"/>
+      <translation>Atribuição do Botão Enter</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1227"/>
       <source>PlayStation TV Mode (PSTV)</source>
-      <translation type="unfinished"/>
+      <translation>Modo PlayStation TV (PSTV)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1228"/>
       <source>Show Mode</source>
-      <translation type="unfinished"/>
+      <translation>Modo de Exibição</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1229"/>
       <source>Demo Mode</source>
-      <translation type="unfinished"/>
+      <translation>Modo de Demonstração</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1230"/>
       <source>System Language</source>
-      <translation type="unfinished"/>
+      <translation>Idioma do Sistema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1231"/>
       <source>Date Format</source>
-      <translation type="unfinished"/>
+      <translation>Formato de Data</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1232"/>
       <source>Time Format</source>
-      <translation type="unfinished"/>
+      <translation>Formato de Tempo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1233"/>
       <source>IME Languages</source>
-      <translation type="unfinished"/>
+      <translation>IME Languages</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1235"/>
       <source>Boot Games in Fullscreen</source>
-      <translation type="unfinished"/>
+      <translation>Iniciar Jogos em Tela Cheia</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1236"/>
       <source>Show Live Area Before Booting</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar Live Area Antes de Iniciar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1237"/>
       <source>Show Shader Compilation Hint</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar Dica de Compilação de Shaders</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1238"/>
       <source>Update Check Mode</source>
-      <translation type="unfinished"/>
+      <translation>Modo de Verificação de Atualizações</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1239"/>
       <source>Log Compatibility Warnings</source>
-      <translation type="unfinished"/>
+      <translation>Registrar Avisos de Compatibilidade</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1240"/>
       <source>Enable Texture Cache</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Cache de Texturas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1241"/>
       <source>Archive Log</source>
-      <translation type="unfinished"/>
+      <translation>Arquivo de Registro</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1242"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1243"/>
       <source>Log Level</source>
-      <translation type="unfinished"/>
+      <translation>Nível de Registro</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1244"/>
       <source>Enable Discord Rich Presence</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Discord Rich Presence</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1245"/>
       <source>Performance Overlay</source>
-      <translation type="unfinished"/>
+      <translation>Sobreposição de Desempenho</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1246"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1247"/>
       <source>Overlay Detail</source>
-      <translation type="unfinished"/>
+      <translation>Detalhe da Sobreposição</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1248"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1249"/>
       <source>Overlay Position</source>
-      <translation type="unfinished"/>
+      <translation>Posição da Sobreposição</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1250"/>
       <source>Stretch the Display Area</source>
-      <translation type="unfinished"/>
+      <translation>Esticar a Área de Exibição</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1251"/>
       <source>Fullscreen HD Pixel Perfect</source>
-      <translation type="unfinished"/>
+      <translation>Tela Cheia HD Pixel Perfect</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1252"/>
       <source>File Loading Delay</source>
-      <translation type="unfinished"/>
+      <translation>Atraso no Carregamento de Arquivos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1253"/>
@@ -2993,153 +3006,153 @@ Verifique o log para mais detalhes.</translation>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1255"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1256"/>
       <source>Emulated System Storage Folder</source>
-      <translation type="unfinished"/>
+      <translation>Pasta de Armazenamento do Sistema Emulado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1257"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1258"/>
       <source>Custom Config Settings</source>
-      <translation type="unfinished"/>
+      <translation>Configurações Personalizadas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1259"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1260"/>
       <source>Screenshot Format</source>
-      <translation type="unfinished"/>
+      <translation>Formato de Captura de Tela</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1262"/>
       <source>Show welcome screen</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar tela de boas-vindas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1263"/>
       <source>Warn when firmware is missing</source>
-      <translation type="unfinished"/>
+      <translation>Avisar quando o firmware estiver ausente</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1264"/>
       <source>Show exit app confirmation</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar confirmação de saída do aplicativo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1265"/>
       <source>Warn when running with administrator privileges</source>
-      <translation type="unfinished"/>
+      <translation>Avise quando estiver sendo executado com privilégios de administrador</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1266"/>
       <source>Rounded corners</source>
-      <translation type="unfinished"/>
+      <translation>Cantos arredondados</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1267"/>
       <source>Interface Language</source>
-      <translation type="unfinished"/>
+      <translation>Interface: Idioma</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1268"/>
       <source>Log Buffer Size</source>
-      <translation type="unfinished"/>
+      <translation>Tamanho do Buffer de Registro</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1269"/>
       <source>Log Font</source>
-      <translation type="unfinished"/>
+      <translation>Fonte do Registro</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1270"/>
       <source>Stylesheet</source>
-      <translation type="unfinished"/>
+      <translation>Folha de Estilos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1272"/>
       <source>PSN Signed In</source>
-      <translation type="unfinished"/>
+      <translation>PSN Conectada</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1273"/>
       <source>Enable HTTP Networking</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Rede HTTP</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1274"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1275"/>
       <source>Timeout Attempts</source>
-      <translation type="unfinished"/>
+      <translation>Tentativas de Reconexão</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1276"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1277"/>
       <source>Timeout Sleep</source>
-      <translation type="unfinished"/>
+      <translation>Atraso de Reconexão</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1278"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1279"/>
       <source>Read End Attempts</source>
-      <translation type="unfinished"/>
+      <translation>Tentativas de Leitura Final</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1280"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1281"/>
       <source>Read End Sleep</source>
-      <translation type="unfinished"/>
+      <translation>Atraso de Leitura Final</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1282"/>
       <source>Ad-Hoc Address</source>
-      <translation type="unfinished"/>
+      <translation>Endereço Ad Hoc</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1284"/>
       <source>Import Logging</source>
-      <translation type="unfinished"/>
+      <translation>Registro de Importação</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1285"/>
       <source>Export Logging</source>
-      <translation type="unfinished"/>
+      <translation>Registro de Exportação</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1286"/>
       <source>Log Active Shaders</source>
-      <translation type="unfinished"/>
+      <translation>Registrar Shaders Ativos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1287"/>
       <source>Log Shader Uniforms</source>
-      <translation type="unfinished"/>
+      <translation>Registrar Uniformes de Shader</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1288"/>
       <source>Save color surfaces</source>
-      <translation type="unfinished"/>
+      <translation>Salvar superfícies coloridas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1289"/>
       <source>Vulkan Validation Layer</source>
-      <translation type="unfinished"/>
+      <translation>Camada de Validação do Vulkan</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1290"/>
       <source>ELF Dumping</source>
-      <translation type="unfinished"/>
+      <translation>Dump de ELF</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1291"/>
       <source>Tracy Profiler</source>
-      <translation type="unfinished"/>
+      <translation>Tracy Profiler</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1292"/>
       <source>Primitive Implementation</source>
-      <translation type="unfinished"/>
+      <translation>Implementação básica</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1293"/>
       <source>Tracy modules list</source>
-      <translation type="unfinished"/>
+      <translation>Lista de módulos Tracy</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1395"/>
@@ -3154,17 +3167,17 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1398"/>
       <source>Save</source>
-      <translation type="unfinished"/>
+      <translation>Salvar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1399"/>
       <source>Discard</source>
-      <translation type="unfinished"/>
+      <translation>Descartar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1400"/>
       <source>Cancel</source>
-      <translation type="unfinished"/>
+      <translation>Cancel</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.cpp" line="1441"/>
@@ -3177,536 +3190,550 @@ Verifique o log para mais detalhes.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="28"/>
       <source>Enable CPU Optimizations</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Otimizações de CPU</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="30"/>
       <source>Backend Renderer</source>
-      <translation type="unfinished"/>
+      <translation>Backend de Renderização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="32"/>
       <source>Graphics Device</source>
-      <translation type="unfinished"/>
+      <translation>Dispositivo Gráfico</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="34"/>
       <source>Custom Driver</source>
-      <translation type="unfinished"/>
+      <translation>Driver Personalizado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="36"/>
       <source>Rendering Accuracy</source>
-      <translation type="unfinished"/>
+      <translation>Precisão de Renderização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="38"/>
       <source>Internal Resolution Upscaling</source>
-      <translation type="unfinished"/>
+      <translation>Upscaling de Resolução Interna</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="40"/>
       <source>Memory Mapping</source>
-      <translation type="unfinished"/>
+      <translation>Mapeamento de Memória</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="42"/>
       <source>Audio Backend</source>
-      <translation type="unfinished"/>
+      <translation>Backend de Áudio</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="44"/>
       <source>Vulkan Validation Layer</source>
-      <translation type="unfinished"/>
+      <translation>Camada de Validação do Vulkan</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="61"/>
       <source>Restart Required</source>
-      <translation type="unfinished"/>
+      <translation>Reinicialização necessária</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="62"/>
       <source>Some changes need an app restart to fully take effect.</source>
-      <translation type="unfinished"/>
+      <translation>Algumas alterações exigem a reinicialização do aplicativo para que tenham efeito total.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="64"/>
       <source>Restart App</source>
-      <translation type="unfinished"/>
+      <translation>Reiniciar Aplicativo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="65"/>
       <source>Restart Later</source>
-      <translation type="unfinished"/>
+      <translation>Reiniciar mais tarde</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="67"/>
       <source>These changed settings will apply after restart:
 - %1</source>
-      <translation type="unfinished"/>
+      <translation>As configurações alteradas serão aplicadas após a reinicialização:
+- %1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="78"/>
       <source>Control how low-level modules are loaded.</source>
-      <translation type="unfinished"/>
+      <translation>Controle como os módulos de baixo nível são carregados.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="80"/>
       <source>Manage CPU behavior.</source>
-      <translation type="unfinished"/>
+      <translation>Gerenciar o comportamento da CPU.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="82"/>
       <source>Tune renderer behavior, textures, and shader behavior.</source>
-      <translation type="unfinished"/>
+      <translation>Ajuste o comportamento do renderizador, as texturas e o comportamento dos shaders.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="84"/>
       <source>Adjust audio.</source>
-      <translation type="unfinished"/>
+      <translation>Ajustar áudio.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="86"/>
       <source>Choose how front and back camera input should be simulated.</source>
-      <translation type="unfinished"/>
+      <translation>Escolha como a entrada das câmeras frontal e traseira deve ser simulada.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="88"/>
       <source>Set regional behavior, and emulated console system related settings here.</source>
-      <translation type="unfinished"/>
+      <translation>Configure o comportamento regional e as configurações relacionadas ao sistema de console emulado aqui.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="90"/>
       <source>Configure app-level behavior in this section.</source>
-      <translation type="unfinished"/>
+      <translation>Configure o comportamento do aplicativo nesta seção.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="92"/>
       <source>Customize the Vita3K interface.</source>
-      <translation type="unfinished"/>
+      <translation>Personalize a interface do Vita3K.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="94"/>
       <source>Configure network related settings here.</source>
-      <translation type="unfinished"/>
+      <translation>Configure as configurações relacionadas à rede aqui.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="96"/>
       <source>Internal diagnostics, GPU debugging, and watch controls live here. These settings are mainly for developers.</source>
-      <translation type="unfinished"/>
+      <translation>Diagnósticos internos, depuração de GPU e controles de monitoramento estão disponíveis aqui. Essas configurações são principalmente para desenvolvedores.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="104"/>
       <source>Point your mouse at an option to display a description here.</source>
-      <translation type="unfinished"/>
+      <translation>Passe o mouse sobre uma opção para exibir uma descrição aqui.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="105"/>
       <source>Automatically select modules to load. Recommended for most apps.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar automaticamente os módulos a serem carregados. Recomendado para a maioria dos aplicativos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="106"/>
       <source>Select this mode to load modules automatically in addition to selected modules from the list on the right.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar este modo para carregar módulos automaticamente, além dos módulos selecionados na lista à direita.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="107"/>
       <source>Only load the modules selected from the list. Advanced users only.</source>
-      <translation type="unfinished"/>
+      <translation>Carregar apenas os módulos selecionados da lista. Apenas para usuários avançados.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="108"/>
       <source>Enable Dynarmic JIT optimizations. Improves performance.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar otimizações JIT do Dynarmic. Melhora o desempenho.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="109"/>
       <source>Select the preferred backend renderer. Vulkan is recommended for most systems.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione o backend de renderização preferido. O Vulkan é recomendado para a maioria dos sistemas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="110"/>
       <source>Set the renderer accuracy level for Vulkan. High accuracy may improve visuals but reduce performance.</source>
-      <translation type="unfinished"/>
+      <translation>Definir o nível de precisão do renderizador para o Vulkan. A precisão alta pode melhorar a qualidade visual, mas reduzir o desempenho.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="111"/>
       <source>Enable V-Sync for OpenGL. Reduces screen tearing.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar V-Sync para OpenGL. Reduz os rasgos na tela.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="112"/>
       <source>Speed hack, disabling turns off surface syncing between CPU and GPU. Surface syncing is needed by a few games.
 Gives a big performance boost if disabled (in particular when upscaling is on).</source>
-      <translation type="unfinished"/>
+      <translation>O "speed hack" desativa a sincronização da superfície entre a CPU e a GPU. A sincronização da superfície é necessária para alguns jogos.
+Desativá-lo pode proporcionar um grande aumento de desempenho, especialmente quando o upscaling está ativado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="113"/>
       <source>Allow pipelines to be compiled concurrently on multiple concurrent threads.
 This decreases pipeline compilation stutter at the cost of temporary graphical glitches.</source>
-      <translation type="unfinished"/>
+      <translation>Permitir que os pipelines sejam compilados de forma concorrente em várias threads.
+Isso reduz a lentidão na compilação dos pipelines, mas pode causar pequenas falhas gráficas temporárias.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="114"/>
       <source>Select the final image filter to apply.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione o filtro de imagem final a ser aplicado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="115"/>
       <source>Select which GPU Vita3k should use.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione qual GPU o Vita3k deve usar.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="116"/>
       <source>Scale the games resolution by a multiplier.
 Experimental: apps are not guaranteed to render properly at more than 1x.</source>
-      <translation type="unfinished"/>
+      <translation>Ajuste a resolução dos jogos por um fator de multiplicação.
+Experimental: não há garantia de que os aplicativos serão renderizados corretamente com fatores maiores que 1x.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="117"/>
       <source>Technique to increase the sharpness of textures which are sloped relative to the viewer.
 It has no drawbacks but can impact performance on older GPUs.</source>
-      <translation type="unfinished"/>
+      <translation>Técnica para aumentar a nitidez de texturas que estão inclinadas em relação ao observador.
+Não apresenta desvantagens, mas pode afetar o desempenho em GPUs mais antigas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="118"/>
       <source>Export textures used by the app to the textures folder.</source>
-      <translation type="unfinished"/>
+      <translation>Exporte as texturas usadas pelo aplicativo para a pasta de texturas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="119"/>
       <source>Import replacement textures from the textures folder.</source>
-      <translation type="unfinished"/>
+      <translation>Importe texturas de substituição da pasta de texturas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="120"/>
       <source>Format to export textures in.</source>
-      <translation type="unfinished"/>
+      <translation>Formato para exportar texturas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="121"/>
       <source>Enable shader caching. Reduces stuttering on subsequent runs.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar o cache de shaders. Reduz o travamento em execuções subsequentes.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="122"/>
       <source>Pass generated Spir-V shader directly to driver.
 Note that some beneficial extensions will be disabled, and not all GPUs are compatible with this.</source>
-      <translation type="unfinished"/>
+      <translation>Envia o shader Spir-V gerado diretamente para o driver.
+Observe que algumas extensões benéficas serão desativadas e nem todas as GPUs são compatíveis com isso.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="123"/>
       <source>Game hack. May double the framerate from 30 FPS to 60 FPS in some games, but can cause some games to run twice as fast.</source>
-      <translation type="unfinished"/>
+      <translation>Modificação do jogo. Pode dobrar a taxa de quadros de 30 FPS para 60 FPS em alguns jogos, mas pode fazer com que alguns jogos rodem duas vezes mais rápido.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="124"/>
       <source>Memory mapping improved performance, reduces memory usage and fixes many graphical issues. However, it may be unstable on some GPUs.</source>
-      <translation type="unfinished"/>
+      <translation>O mapeamento de memória melhorou o desempenho, reduziu o uso de memória e corrigiu muitos problemas gráficos. No entanto, pode ser instável em algumas GPUs.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="125"/>
       <source>Select the audio backend. Cubeb is recommended for most systems.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione o backend de áudio. O Cubeb é recomendado para a maioria dos sistemas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="126"/>
       <source>Set the in-game audio volume.</source>
-      <translation type="unfinished"/>
+      <translation>Ajustar o volume do áudio no jogo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="127"/>
       <source>Enable background music for generated Vita themes when the selected theme provides an ATRAC9 BGM file.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar a reprodução de música de fundo para temas Vita gerados quando o tema selecionado fornecer um arquivo de música ATRAC9.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="128"/>
       <source>Set the playback volume for Vita theme background music. This only affects interface theme music.</source>
-      <translation type="unfinished"/>
+      <translation>Defina o volume de reprodução da música de fundo do tema do Vita. Isso afeta apenas a música do tema da interface.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="129"/>
       <source>Enable advanced audio library NGS support.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar suporte avançado à biblioteca de áudio NGS.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="130"/>
       <source>Select the front camera source.
 Solid Color or Static Image can be used as substitutes.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar a fonte da câmera frontal.
+Cores Sólidas ou Imagem Estática podem ser usadas como substitutos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="131"/>
       <source>Select the back camera source.
 Solid Color or Static Image can be used as substitutes.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar a fonte da câmera traseira.
+Cores Sólidas ou Imagem Estática podem ser usadas como substitutos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="132"/>
       <source>Select which button acts as the Enter/Confirm button. Some apps ignore this setting.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar qual botão funciona como botão Enter/Confirmar. Alguns aplicativos podem ignorar esta configuração.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="133"/>
       <source>Enable PlayStation TV mode.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar o modo PlayStation TV.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="134"/>
       <source>Enable Show Mode.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Exibir Modo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="135"/>
       <source>Enable Demo Mode.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar Modo de Demonstração.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="136"/>
       <source>Automatically enter fullscreen when booting an app.</source>
-      <translation type="unfinished"/>
+      <translation>Entre automaticamente no modo de tela cheia ao iniciar um aplicativo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="137"/>
       <source>Show an imitated PS Vita Live Area screen before booting an app.</source>
-      <translation type="unfinished"/>
+      <translation>Mostra uma simulação da tela PS Vita Live Area antes de iniciar um aplicativo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="138"/>
       <source>Show a hint when shaders are being compiled during gameplay.</source>
-      <translation type="unfinished"/>
+      <translation>Exibir uma dica quando os shaders estão sendo compilados durante a jogabilidade.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="139"/>
       <source>Choose whether Vita3K checks for updates at startup.
 &quot;Check&quot; notifies you when a newer build is available, and &quot;Don&apos;t Check&quot; disables startup checks.</source>
-      <translation type="unfinished"/>
+      <translation>Escolha se o Vita3K verifica atualizações ao iniciar.
+"Verificar" notifica quando uma versão mais recente estiver disponível, e "Não verificar" desativa as verificações na inicialização.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="140"/>
       <source>Log compatibility database related warnings.</source>
-      <translation type="unfinished"/>
+      <translation>Registrar avisos relacionados ao banco de dados de compatibilidade.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="141"/>
       <source>Enable the texture cache. Improves performance in games at the cost of additional VRAM usage.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar o cache de texturas. Melhora o desempenho em jogos ao custo de uso adicional de VRAM.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="142"/>
       <source>Keep a duplicate of the log file named after the current title when an app runs.</source>
-      <translation type="unfinished"/>
+      <translation>Manter uma cópia do arquivo de registro usando o título atual como nome sempre que um aplicativo for executado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="143"/>
       <source>Select the verbosity of the logging system.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar o nível de detalhe do sistema de registro.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="144"/>
       <source>Enable Discord Rich Presence to show what app you&apos;re running on Discord.</source>
-      <translation type="unfinished"/>
+      <translation>Ativa o Discord Rich Presence para mostrar qual aplicativo você está executando no Discord.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="145"/>
       <source>Show a performance overlay with FPS and other statistics.</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar uma sobreposição de desempenho com FPS e outras estatísticas.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="146"/>
       <source>Select the detail level for the performance overlay.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar o nível de detalhe da sobreposição de desempenho.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="147"/>
       <source>Select the location to display the performance overlay in.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar a posição para exibir a sobreposição de desempenho.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="148"/>
       <source>Add an artificial delay to file loading. This is required for some games that load files too quickly compared to real hardware (e.g., Silent Hill).</source>
-      <translation type="unfinished"/>
+      <translation>Adicionar um atraso artificial ao carregamento de arquivos. Isso é necessário para alguns jogos que carregam arquivos muito rapidamente em comparação com o hardware real (por exemplo, Silent Hill).</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="149"/>
       <source>Stretch the display area to fill the entire window, ignoring the original aspect ratio.</source>
-      <translation type="unfinished"/>
+      <translation>Esticar a área de exibição para preencher toda a janela, ignorando a proporção de aspecto original.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="150"/>
       <source>Check the box to get a pixel perfect rendering with HD resolutions (1080p, 4K) in fullscreen on a 16:9 aspect ratio monitor at the price of slight cropping at the top and the bottom of the screen.</source>
-      <translation type="unfinished"/>
+      <translation>Marcar a caixa para obter uma renderização Pixel Perfect com resoluções HD (1080p, 4K) em Tela Cheia em um monitor com proporção de aspecto 16:9, ao custo de um pequeno corte na parte superior e inferior da tela.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="151"/>
       <source>Change the location of the emulated system storage folder.
 If you move to a different folder, move your existing data there manually.</source>
-      <translation type="unfinished"/>
+      <translation>Altere a localização da pasta de armazenamento do sistema emulado.
+Se você mover para uma pasta diferente, mova seus dados existentes para lá manualmente.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="152"/>
       <source>This will remove all per-app custom configuration files. This action cannot be undone.</source>
-      <translation type="unfinished"/>
+      <translation>Isso removerá todos os arquivos de configuração personalizada por aplicativo. Esta ação não pode ser desfeita.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="153"/>
       <source>Select image format to select screenshots in.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar o formato de imagem para salvar as capturas de tela.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="154"/>
       <source>Pretend to be signed in to PlayStation Network (but offline).</source>
-      <translation type="unfinished"/>
+      <translation>Simular estar conectado à PlayStation Network (mas offline).</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="155"/>
       <source>Enable HTTP networking support for apps that use it.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar o suporte à rede HTTP para aplicativos que a utilizam.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="156"/>
       <source>How many times to retry connecting when the server doesn&apos;t respond.  Could be useful if you have very unstable or VERY SLOW internet.</source>
-      <translation type="unfinished"/>
+      <translation>Quantas vezes tentar reconectar quando o servidor não responde. Pode ser útil se você tiver uma internet muito instável ou MUITO LENTA.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="157"/>
       <source>How long to wait between connection retries. Could be useful if you have very unstable or VERY SLOW internet.</source>
-      <translation type="unfinished"/>
+      <translation>Quanto tempo esperar entre as tentativas de reconexão. Pode ser útil se você tiver uma conexão de internet muito instável ou MUITO LENTA.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="158"/>
       <source>How many retries to attempt when there isn&apos;t more data to read, lower can improve performance but can make games unstable if you have bad enough internet.</source>
-      <translation type="unfinished"/>
+      <translation>Quantas tentativas realizar quando não houver mais dados para ler. Valores menores podem melhorar o desempenho, mas podem deixar os jogos instáveis se a sua internet for muito ruim.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="159"/>
       <source>How long to wait between read attempt retries, lower can improve performance but can make games unstable if you have bad enough internet</source>
-      <translation type="unfinished"/>
+      <translation>Tempo de espera entre as tentativas de leitura; um valor menor pode melhorar o desempenho, mas pode tornar os jogos instáveis se sua conexão com a internet for ruim demais</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="160"/>
       <source>Select the IP address to be used in adhoc networking.</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar o endereço IP a ser usado na rede ad hoc.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="161"/>
       <source>Log module import symbols.</source>
-      <translation type="unfinished"/>
+      <translation>Registrar os símbolos de importação do módulo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="162"/>
       <source>Log module export symbols.</source>
-      <translation type="unfinished"/>
+      <translation>Registrar os símbolos de exportação do módulo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="163"/>
       <source>Log active shader programs.</source>
-      <translation type="unfinished"/>
+      <translation>Registrar os programas de shader ativos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="164"/>
       <source>Log shader uniform values.</source>
-      <translation type="unfinished"/>
+      <translation>Registrar os valores dos uniformes de shader.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="165"/>
       <source>Save color surfaces to files.</source>
-      <translation type="unfinished"/>
+      <translation>Salvar superfícies de cores em arquivos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="166"/>
       <source>Enable Vulkan validation layers. Useful for debugging but reduces performance.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar as camadas de validação do Vulkan. Útil para depuração, mas reduz o desempenho.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="167"/>
       <source>Dump loaded code as ELFs.</source>
-      <translation type="unfinished"/>
+      <translation>Fazer dump do código carregado como ELFs.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="168"/>
       <source>The Tracy profiler implementation in the emulator allows among other things to track the functions that a game calls in real-time and visualize them in a timeline with timings for every frame and audio buffer.</source>
-      <translation type="unfinished"/>
+      <translation>A implementação do profiler Tracy no emulador permite, entre outras coisas, rastrear as funções que um jogo chama em tempo real e visualizá-las em uma linha do tempo, com informações de tempo para cada quadro e buffer de áudio.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="169"/>
       <source>The primitive Tracy implementation for HLE modules allows for all HLE module calls to be logged without manual instrumentation needed. However it is just a general workaround that doesn&apos;t count for statistic analysis neither for trace searching on Tracy. Due to the amount of functions being logged due to this implementation Tracy logs can become gigabytes long in a matter of minutes. Because of this it is only recommended to be used when the module(s) to debug aren&apos;t available for advanced profiling or a more general overview of the function calls is needed and in a PC with at least 12GB (Linux) or 16GB (Windows) of RAM.</source>
-      <translation type="unfinished"/>
+      <translation>A implementação básica do Tracy para módulos HLE permite registrar todas as chamadas de módulos HLE sem necessidade de instrumentação manual. No entanto, é apenas uma solução alternativa geral que não conta para análise estatística nem para pesquisa de rastreamentos no Tracy. Devido à grande quantidade de funções registradas por essa implementação, os logs do Tracy podem atingir gigabytes em poucos minutos. Por isso, recomenda-se usá-la apenas quando os módulos a depurar não estiverem disponíveis para criação de perfil avançada ou quando for necessária uma visão geral das chamadas de função, em um PC com pelo menos 12GB (Linux) ou 16GB (Windows) de RAM.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="170"/>
       <source>Available modules for advanced profiling. Modules enabled for advanced profiling don&apos;t only provide function call timings but also log the arguments they were called with for every single function call except arguments driving a large amount of data such as large sized arrays. Advanced profiling requires functions to be manually instrumented in source code.</source>
-      <translation type="unfinished"/>
+      <translation>Módulos disponíveis para criação de perfil avançada. Os módulos ativados para criação de perfil avançada não apenas fornecem os tempos de chamada das funções, mas também registram os argumentos usados em cada chamada, exceto argumentos que manipulam grandes volumes de dados, como arrays muito grandes. A criação de perfil avançada exige que as funções sejam instrumentadas manualmente no código-fonte.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="171"/>
       <source>Set the system language reported to applications.</source>
-      <translation type="unfinished"/>
+      <translation>Defina o idioma do sistema que será reportado aos aplicativos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="172"/>
       <source>Set the date format used by the emulated system.</source>
-      <translation type="unfinished"/>
+      <translation>Definir o formato de data usado pelo sistema emulado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="173"/>
       <source>Set the time format used by the emulated system.</source>
-      <translation type="unfinished"/>
+      <translation>Definir o formato de hora usado pelo sistema emulado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="174"/>
       <source>Select which IME keyboard languages are available to applications.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione quais idiomas de teclado IME (Input Method Editor) estão disponíveis para os aplicativos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="175"/>
       <source>Show the Welcome Dialog at startup.</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar a Caixa de Diálogo de Boas-Vindas na inicialização.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="176"/>
       <source>Show a warning before launching a game when one or more firmware packages are missing.</source>
-      <translation type="unfinished"/>
+      <translation>Exiba um aviso antes de iniciar um jogo quando um ou mais pacotes de firmware estiverem faltando.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="177"/>
       <source>Show a confirmation dialog before closing a running app.</source>
-      <translation type="unfinished"/>
+      <translation>Exibir uma caixa de diálogo de confirmação antes de fechar um aplicativo em execução.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="178"/>
       <source>Show a warning at startup when Vita3K is launched with administrator or root privileges.</source>
-      <translation type="unfinished"/>
+      <translation>Exibir um aviso na inicialização quando o Vita3K é iniciado com privilégios de administrador ou root.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="179"/>
       <source>Enable rounded corners for the game window on Windows.
 Unsupported Windows versions may ignore this setting.</source>
-      <translation type="unfinished"/>
+      <translation>Ativar cantos arredondados para a janela do jogo no Windows.
+Versões do Windows não suportadas podem ignorar essa configuração.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="180"/>
       <source>Set the maximum number of log lines to keep in memory.
 Set to 0 to remove the user cap and use the built-in safety limit.</source>
-      <translation type="unfinished"/>
+      <translation>Defina o número máximo de linhas de log a serem mantidas na memória.
+Defina como 0 para remover o limite de usuários e usar o limite de segurança interno.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="181"/>
       <source>Choose the font family used by the log view.</source>
-      <translation type="unfinished"/>
+      <translation>Escolha a família de fontes usada pelo visualizador de registros.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="182"/>
       <source>Select the visual theme for the application.
 You can also place custom .qss files in the gui-configs folder.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione o tema visual para o aplicativo.
+Você também pode colocar arquivos .qss personalizados na pasta gui-configs.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog_tooltips.cpp" line="183"/>
       <source>Select the desktop interface language used by the Qt frontend.
 Use System Default to follow the operating system language.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione o idioma da interface do desktop usado pelo frontend Qt.
+Use "Padrão do Sistema" para seguir o idioma do sistema operacional.</translation>
     </message>
   </context>
   <context>
@@ -3714,40 +3741,40 @@ Use System Default to follow the operating system language.</source>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="525"/>
       <source>the installed Vita theme &quot;%1&quot; could not be found</source>
-      <translation type="unfinished"/>
+      <translation>o tema do Vita instalado "%1" não pôde ser encontrado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="531"/>
       <source>the selected Vita background &quot;%1&quot; is no longer available</source>
-      <translation type="unfinished"/>
+      <translation>o plano de fundo do Vita selecionado "%1" não está mais disponível</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="547"/>
       <source>the generated Vita theme stylesheet could not be rebuilt</source>
-      <translation type="unfinished"/>
+      <translation>A folha de estilo do tema para PS Vita gerada não pôde ser reconstruída</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="673"/>
       <source>Light</source>
       <comment>Stylesheets</comment>
-      <translation type="unfinished"/>
+      <translation>Luz</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="682"/>
       <source>Dark</source>
       <comment>Stylesheets</comment>
-      <translation type="unfinished"/>
+      <translation>Dark</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="1054"/>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="1057"/>
       <source>Vita Theme: %1</source>
-      <translation type="unfinished"/>
+      <translation>Tema da Vita: %1</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/theme_manager.cpp" line="1057"/>
       <source>Generated</source>
-      <translation type="unfinished"/>
+      <translation>Gerado</translation>
     </message>
   </context>
   <context>
@@ -3986,332 +4013,333 @@ Todos os dados do usuário serão perdidos!</translation>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="125"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1077"/>
       <source>Vita Themes</source>
-      <translation type="unfinished"/>
+      <translation>Temas para PS Vita</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="198"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="207"/>
       <source>Installed Themes</source>
-      <translation type="unfinished"/>
+      <translation>Temas instalados</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="208"/>
       <source>Select an installed Vita theme to preview it, choose a primary background, and prepare a generated emulator theme.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione um tema do Vita instalado para visualizá-lo, escolha um plano de fundo principal e prepare um tema de emulador gerado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="245"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="270"/>
       <source>Preview</source>
-      <translation type="unfinished"/>
+      <translation>Pré-visualização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="264"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="831"/>
       <source>No preview available</source>
-      <translation type="unfinished"/>
+      <translation>Nenhuma pré-visualização disponível</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="271"/>
       <source>Shows the currently previewed Vita background. Select a row in the list to compare slides, or use Primary to choose which one gets applied.</source>
-      <translation type="unfinished"/>
+      <translation>Mostra o plano de fundo do PS Vita atualmente em visualização. Selecione uma linha na lista para comparar as opções, ou use "Primário" para escolher qual será aplicado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="281"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="343"/>
       <source>Slides</source>
-      <translation type="unfinished"/>
+      <translation>Slides</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="292"/>
       <source>Cycle Backgrounds</source>
-      <translation type="unfinished"/>
+      <translation>Ciclo de Fundos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="293"/>
       <source>Rotate through the backgrounds checked in the list below. The primary background always remains part of the cycle order.</source>
-      <translation type="unfinished"/>
+      <translation>Alterne entre os fundos selecionados na lista abaixo. O fundo principal sempre permanece na ordem de ciclo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="295"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="324"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="428"/>
       <source>Cycle</source>
-      <translation type="unfinished"/>
+      <translation>Cycle</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="298"/>
       <source>Every</source>
-      <translation type="unfinished"/>
+      <translation>Every</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="303"/>
       <source> s</source>
-      <translation type="unfinished"/>
+      <translation> s</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="309"/>
       <source>Cycle Interval</source>
-      <translation type="unfinished"/>
+      <translation>Intervalo de Ciclo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="310"/>
       <source>Choose how long each selected background stays on screen before the next fade begins.</source>
-      <translation type="unfinished"/>
+      <translation>Escolha por quanto tempo cada plano de fundo selecionado permanece na tela antes que a próxima transição comece.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="324"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="424"/>
       <source>Background</source>
-      <translation type="unfinished"/>
+      <translation>Segundo plano</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="324"/>
       <source>Primary</source>
-      <translation type="unfinished"/>
+      <translation>Primary</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="344"/>
       <source>Select a slide to preview it. Use the Primary column to choose the applied background and the Cycle column to decide which slides rotate.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione um slide para visualizá-lo. Use a coluna "Primário" para escolher o fundo aplicado e a coluna "Ciclo" para definir quais slides serão exibidos em sequência.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="357"/>
       <source>Appearance</source>
-      <translation type="unfinished"/>
+      <translation>Appearance</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="368"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="377"/>
       <source>Background Opaqueness</source>
-      <translation type="unfinished"/>
+      <translation>Opacidade de fundo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="378"/>
       <source>Adjust how strongly the generated theme dims the background behind Vita shell panels for readability.</source>
-      <translation type="unfinished"/>
+      <translation>Ajuste a intensidade com que o tema gerado escurece o fundo dos painéis da interface do Vita para melhorar a legibilidade.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="384"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="389"/>
       <source>Normalize Font Colors</source>
-      <translation type="unfinished"/>
+      <translation>Normalizar Cores da Fonte</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="390"/>
       <source>Use a more reliable light or dark text palette instead of the original Vita theme font colors when generating the stylesheet.</source>
-      <translation type="unfinished"/>
+      <translation>Use uma paleta de cores mais confiável, seja clara ou escura, em vez das cores originais da fonte do tema Vita ao gerar a folha de estilo.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="393"/>
       <source>Details</source>
-      <translation type="unfinished"/>
+      <translation>Detalhes</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="408"/>
       <source>Version</source>
-      <translation type="unfinished"/>
+      <translation>Versão</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="412"/>
       <source>Theme ID</source>
-      <translation type="unfinished"/>
+      <translation>ID do Tema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="416"/>
       <source>Installed Size</source>
-      <translation type="unfinished"/>
+      <translation>Tamanho instalado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="420"/>
       <source>Updated</source>
-      <translation type="unfinished"/>
+      <translation>Updated</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="458"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="462"/>
       <source>Refresh</source>
-      <translation type="unfinished"/>
+      <translation>Atualizar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="463"/>
       <source>Rescan the Vita theme folder and update the installed theme list.</source>
-      <translation type="unfinished"/>
+      <translation>Reexamine a pasta do tema do Vita e atualize a lista de temas instalados.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="465"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="469"/>
       <source>Open Theme Folder</source>
-      <translation type="unfinished"/>
+      <translation>Abrir pasta do tema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="470"/>
       <source>Open the selected theme&apos;s folder in the file manager.</source>
-      <translation type="unfinished"/>
+      <translation>Abre a pasta do tema selecionado no gerenciador de arquivos.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="474"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="478"/>
       <source>Delete</source>
-      <translation type="unfinished"/>
+      <translation>Excluir</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="479"/>
       <source>Remove the selected installed Vita theme from ux0/theme.</source>
-      <translation type="unfinished"/>
+      <translation>Remova o tema do Vita selecionado da pasta ux0/theme.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="481"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="486"/>
       <source>Apply</source>
-      <translation type="unfinished"/>
+      <translation>Apply</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="487"/>
       <source>Generate and apply the emulator theme using the currently selected background, cycling options, and appearance settings.</source>
-      <translation type="unfinished"/>
+      <translation>Gerar e aplicar o tema do emulador usando o plano de fundo selecionado, as opções de ciclagem e as configurações de aparência.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="562"/>
       <source>%1
 %2</source>
-      <translation type="unfinished"/>
+      <translation>%1
+%2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="747"/>
       <source>Set this as the primary background for the generated theme. %1 backgrounds can also be included in cycling.</source>
-      <translation type="unfinished"/>
+      <translation>Defina isso como o plano de fundo principal para o tema gerado. É possível incluir até %1 planos de fundo para que sejam exibidos em sequência.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="749"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="750"/>
       <source>Primary Background</source>
-      <translation type="unfinished"/>
+      <translation>Fundo Primário</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="753"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="757"/>
       <source>Include In Cycle</source>
-      <translation type="unfinished"/>
+      <translation>Incluir no ciclo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="754"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="758"/>
       <source>Include this background when cycling is enabled. The primary background is always kept in the cycle order.</source>
-      <translation type="unfinished"/>
+      <translation>Inclua este plano de fundo quando a alternância estiver habilitada. O plano de fundo principal é sempre mantido na ordem de alternância.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="849"/>
       <source>Unable to load preview</source>
-      <translation type="unfinished"/>
+      <translation>Não foi possível carregar a pré-visualização</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="866"/>
       <source>No themes installed</source>
-      <translation type="unfinished"/>
+      <translation>Nenhum tema instalado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="867"/>
       <source>Install or copy a Vita theme into ux0/theme to get started.</source>
-      <translation type="unfinished"/>
+      <translation>Para começar, instale ou copie um tema do PS Vita para a pasta ux0/theme.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="880"/>
       <source>Unknown provider</source>
-      <translation type="unfinished"/>
+      <translation>Fornecedor desconhecido</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="881"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="885"/>
       <source>Unknown</source>
-      <translation type="unfinished"/>
+      <translation>Desconhecido</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="889"/>
       <source>%1: %2</source>
-      <translation type="unfinished"/>
+      <translation>%1: %2</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="896"/>
       <source>%1 backgrounds every %2 seconds</source>
-      <translation type="unfinished"/>
+      <translation>%1 fundos a cada %2 segundos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="900"/>
       <source>Off (%1 saved)</source>
-      <translation type="unfinished"/>
+      <translation>Desativado (%1 salvo)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="902"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="945"/>
       <source>Off</source>
-      <translation type="unfinished"/>
+      <translation>Desativado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="939"/>
       <source>Single background</source>
-      <translation type="unfinished"/>
+      <translation>Fundo único</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="941"/>
       <source>%1 selected</source>
-      <translation type="unfinished"/>
+      <translation>%1 selecionado</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="943"/>
       <source>%1 saved</source>
-      <translation type="unfinished"/>
+      <translation>%1 salvo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="973"/>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="980"/>
       <source>No package thumbnail</source>
-      <translation type="unfinished"/>
+      <translation>Nenhuma miniatura do pacote</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="995"/>
       <source>%1%</source>
-      <translation type="unfinished"/>
+      <translation>%1%</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1009"/>
       <source>Apply Failed</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao aplicar</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1010"/>
       <source>Vita3K could not generate or apply the selected theme stylesheet.</source>
-      <translation type="unfinished"/>
+      <translation>O Vita3K não conseguiu gerar ou aplicar a folha de estilo do tema selecionado.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1022"/>
       <source>Delete Theme</source>
-      <translation type="unfinished"/>
+      <translation>Excluir Tema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1023"/>
       <source>Delete &quot;%1&quot; from ux0/theme?</source>
-      <translation type="unfinished"/>
+      <translation>Excluir "%1" de ux0/theme?</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1037"/>
       <source>Delete Failed</source>
-      <translation type="unfinished"/>
+      <translation>Falha ao excluir</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1038"/>
       <source>Vita3K could not remove the selected theme folder.</source>
-      <translation type="unfinished"/>
+      <translation>O Vita3K não conseguiu remover a pasta do tema selecionada.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1082"/>
       <source>Select an installed Vita theme to preview its backgrounds and generate a matching emulator theme.</source>
-      <translation type="unfinished"/>
+      <translation>Selecione um tema do Vita instalado para visualizar seus fundos e gerar um tema correspondente para o emulador.</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/vita_themes_dialog.cpp" line="1085"/>
       <source>Choose one primary background, decide which backgrounds should appear in the cycle, adjust readability options, then apply the generated theme.</source>
-      <translation type="unfinished"/>
+      <translation>Escolha um plano de fundo principal, defina quais planos de fundo devem aparecer no ciclo, ajuste as opções de legibilidade e, em seguida, aplique o tema gerado.</translation>
     </message>
   </context>
   <context>
@@ -4347,7 +4375,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/welcome_dialog.cpp" line="147"/>
       <source>Download Firmware: %1</source>
-      <translation type="unfinished"/>
+      <translation>Baixar Firmware: %1</translation>
     </message>
   </context>
   <context>
@@ -4360,7 +4388,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="51"/>
       <source>settings-window</source>
-      <translation type="unfinished"/>
+      <translation>Janela de Configurações</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="142"/>
@@ -4370,7 +4398,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="193"/>
       <source>Module Management</source>
-      <translation type="unfinished"/>
+      <translation>Gerenciamento de Módulos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="202"/>
@@ -4432,12 +4460,12 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="441"/>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3080"/>
       <source>Graphics</source>
-      <translation type="unfinished"/>
+      <translation>Graphics</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="492"/>
       <source>Renderer</source>
-      <translation type="unfinished"/>
+      <translation>Renderizador</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="504"/>
@@ -4497,7 +4525,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="728"/>
       <source>Image Quality</source>
-      <translation type="unfinished"/>
+      <translation>Qualidade de Imagem</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="737"/>
@@ -4544,7 +4572,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="906"/>
       <source>Textures and Shaders</source>
-      <translation type="unfinished"/>
+      <translation>Texturas e shaders</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="918"/>
@@ -4579,7 +4607,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1014"/>
       <source>Use SPIR-V Shader (deprecated)</source>
-      <translation type="unfinished"/>
+      <translation>Use Shader SPIR-V (obsoleto)</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1021"/>
@@ -4604,7 +4632,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1134"/>
       <source>Audio Output</source>
-      <translation type="unfinished"/>
+      <translation>Saída de Áudio</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1146"/>
@@ -4624,7 +4652,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1232"/>
       <source>Features</source>
-      <translation type="unfinished"/>
+      <translation>Features</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1238"/>
@@ -4639,22 +4667,22 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1272"/>
       <source>Theme Music</source>
-      <translation type="unfinished"/>
+      <translation>Música do Tema</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1278"/>
       <source>Vita Theme Music</source>
-      <translation type="unfinished"/>
+      <translation>Música do Tema Vita</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1302"/>
       <source>Enable Vita theme background music</source>
-      <translation type="unfinished"/>
+      <translation>Ativar música de fundo do tema Vita</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1309"/>
       <source>Theme music volume: 50%</source>
-      <translation type="unfinished"/>
+      <translation>Volume da música do tema: 50%</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1362"/>
@@ -4664,7 +4692,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1413"/>
       <source>Camera Sources</source>
-      <translation type="unfinished"/>
+      <translation>Fontes de Câmera</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1422"/>
@@ -4720,7 +4748,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1684"/>
       <source>Console Settings</source>
-      <translation type="unfinished"/>
+      <translation>Configurações do Console</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1693"/>
@@ -4760,7 +4788,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1785"/>
       <source>Region and Language</source>
-      <translation type="unfinished"/>
+      <translation>Região e Idioma</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1791"/>
@@ -4795,7 +4823,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1930"/>
       <source>Behavior</source>
-      <translation type="unfinished"/>
+      <translation>Comportamento</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1939"/>
@@ -4820,7 +4848,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1986"/>
       <source>Update Check Mode</source>
-      <translation type="unfinished"/>
+      <translation>Modo de Verificação de Atualizações</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="1998"/>
@@ -4857,7 +4885,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2069"/>
       <source>Display and Overlay</source>
-      <translation type="unfinished"/>
+      <translation>Exibição e Sobreposição</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2078"/>
@@ -4893,7 +4921,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2208"/>
       <source>Storage and Capture</source>
-      <translation type="unfinished"/>
+      <translation>Armazenamento e Captura</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2220"/>
@@ -4948,12 +4976,12 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2408"/>
       <source>Interface</source>
-      <translation type="unfinished"/>
+      <translation>Interface</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2459"/>
       <source>Appearance</source>
-      <translation type="unfinished"/>
+      <translation>Appearance</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2468"/>
@@ -4968,27 +4996,27 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2502"/>
       <source>Show welcome screen</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar tela de boas-vindas</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2509"/>
       <source>Warn when firmware is missing</source>
-      <translation type="unfinished"/>
+      <translation>Avisar quando o firmware estiver ausente</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2516"/>
       <source>Show exit app confirmation</source>
-      <translation type="unfinished"/>
+      <translation>Mostrar confirmação de saída do aplicativo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2523"/>
       <source>Warn when running with administrator privileges</source>
-      <translation type="unfinished"/>
+      <translation>Avise quando estiver sendo executado com privilégios de administrador</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2530"/>
       <source>Enable rounded corners for the game window</source>
-      <translation type="unfinished"/>
+      <translation>Ativar cantos arredondados para a janela do jogo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2540"/>
@@ -5013,7 +5041,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2626"/>
       <source>Log Font:</source>
-      <translation type="unfinished"/>
+      <translation>Fonte do Registro:</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2659"/>
@@ -5023,7 +5051,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2710"/>
       <source>Connection</source>
-      <translation type="unfinished"/>
+      <translation>Conexão</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2719"/>
@@ -5053,12 +5081,12 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2800"/>
       <source>HTTP Networking</source>
-      <translation type="unfinished"/>
+      <translation>Rede HTTP</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2806"/>
       <source>Timeout and Retry</source>
-      <translation type="unfinished"/>
+      <translation>Timeout e Nova Tentativa</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="2830"/>
@@ -5093,7 +5121,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3016"/>
       <source>Diagnostics</source>
-      <translation type="unfinished"/>
+      <translation>Diagnósticos</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3049"/>
@@ -5128,7 +5156,7 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3124"/>
       <source>Actions</source>
-      <translation type="unfinished"/>
+      <translation>Actions</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3133"/>
@@ -5163,22 +5191,22 @@ O emulador ainda está em seus estágios de desenvolvimento, portanto, qualquer 
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3224"/>
       <source>Tracy Profiler</source>
-      <translation type="unfinished"/>
+      <translation>Tracy Profiler</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3263"/>
       <source>Primitive implementation</source>
-      <translation type="unfinished"/>
+      <translation>Implementação básica</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3331"/>
       <source>Select all</source>
-      <translation type="unfinished"/>
+      <translation>Selecionar tudo</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/settings_dialog.ui" line="3338"/>
       <source>None</source>
-      <translation type="unfinished"/>
+      <translation>Nenhum</translation>
     </message>
   </context>
   <context>

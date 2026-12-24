@@ -54,6 +54,7 @@
     <string name="apps_list_menu_welcome">Tela de boas vindas</string>
     <string name="apps_list_menu_check_updates">Verificar por Atualizações</string>
     <string name="apps_list_menu_about">Sobre</string>
+    <string name="apps_list_menu_trophies">Coleção de Troféus</string>
     <string name="apps_list_search_placeholder">Pesquisar aplicativos\u2026</string>
     <string name="apps_list_sort_title">Título</string>
     <string name="apps_list_sort_last_played">Último Jogado</string>
@@ -680,4 +681,32 @@
     <string name="settings_ime_english_gb">Inglês (GB)</string>
     <string name="settings_ime_turkish">Turco</string>
     <!-- Trophy viewer -->
+    <string name="trophy_back_short">Voltar</string>
+    <string name="trophy_progress_percent_format">%1$d%%</string>
+    <string name="trophy_unlocked_count_format">%1$d / %2$d desbloqueados</string>
+    <string name="trophy_error_title">Não foi possível carregar os troféus</string>
+    <string name="trophy_empty_title">Nenhuma coleção de troféus encontrada</string>
+    <string name="trophy_empty_body">Instale um aplicativo compatível com troféus e inicie-o uma vez para preencher a lista de coleções.</string>
+    <string name="trophy_not_found_title">Dados de troféus indisponíveis</string>
+    <string name="trophy_not_found_body">Não foi possível carregar esta coleção de troféus do armazenamento do emulador.</string>
+    <string name="trophy_detail_not_found_body">Não foi possível carregar os detalhes deste troféu do armazenamento do emulador.</string>
+    <string name="trophy_hidden_title">Troféu Oculto</string>
+    <string name="trophy_hidden_detail">Continue jogando para revelar este troféu.</string>
+    <string name="trophy_filter_all">Todos</string>
+    <string name="trophy_filter_earned">Conquistados</string>
+    <string name="trophy_filter_locked">Bloqueados</string>
+    <string name="trophy_filter_show_hidden">Mostrar ocultos</string>
+    <string name="trophy_filter_empty_title">Nenhum troféu corresponde aos filtros atuais</string>
+    <string name="trophy_filter_empty_body">Ajuste os filtros de estado ou raridade para mostrar mais troféus.</string>
+    <string name="trophy_status_earned">Conquistados</string>
+    <string name="trophy_status_locked">Bloqueados</string>
+    <string name="trophy_grade_platinum">Platina</string>
+    <string name="trophy_grade_gold">Ouro</string>
+    <string name="trophy_grade_silver">Prata</string>
+    <string name="trophy_grade_bronze">Bronze</string>
+    <string name="trophy_grade_unknown">Desconhecido</string>
+    <string name="trophy_detail_grade_label">Raridade</string>
+    <string name="trophy_detail_earned_label">Conquistados</string>
+    <string name="trophy_detail_description_label">Detalhes</string>
+    <string name="trophy_not_yet_earned">Ainda não conquistado</string>
 </resources>
