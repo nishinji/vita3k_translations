@@ -157,8 +157,8 @@
     <string name="updates_open_download_page">Abrir página de Download</string>
     <string name="updates_summary_available">Uma versão mais recente do Vita3K está disponível.\n\nVersão atual: %1$s\nVersão mais recente: %2$s</string>
     <string name="updates_summary_available_with_date">Uma versão mais recente do Vita3K está disponível.\n\nVersão atual: %1$s\nVersão mais recente: %2$s\nData de publicação: %3$s</string>
-    <string name="updates_summary_custom_build">Você está atualmente rodando uma versão não-oficial ou de PR.\n\nAo atualizar, mudará para a última versão oficial e não poderá estar nessa versão customizada/PR.\n\nÚltima versão oficial:%1$s</string>
-    <string name="updates_summary_custom_build_with_date">Você está atualmente rodando uma versão não-oficial ou de PR.\n\nAo atualizar, mudará para a última versão oficial e não poderá estar nessa versão customizada/PR.\n\nÚltima versão oficial:%1$s\nPublicada: %2$s</string>
+    <string name="updates_summary_custom_build">Você está atualmente rodando uma versão não-oficial ou de PR.\n\nAo atualizar, mudará para a última versão oficial e não poderá estar nessa versão customizada/PR.\n\nÚltima versão oficial: %1$s</string>
+    <string name="updates_summary_custom_build_with_date">Você está atualmente rodando uma versão não-oficial ou de PR.\n\nAo atualizar, mudará para a última versão oficial e não poderá estar nessa versão customizada/PR.\n\nÚltima versão oficial: %1$s\nPublicada: %2$s</string>
     <!-- Initial setup -->
     <string name="initial_setup_welcome_title">Bem-vindo ao Vita3K</string>
     <string name="initial_setup_welcome_body">O Vita3K é um emulador de PlayStation Vita de código aberto, escrito em C++ para Windows, Linux, macOS, e Android. O emulador ainda está em desenvolvimento ativo, então seu feedback e testes são muito apreciados.</string>

@@ -1895,7 +1895,7 @@ Feche o Vita3K e reinicie-o sem privilégios elevados.</translation>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="2072"/>
       <source>VOLUME: %1%</source>
-      <translation>VOLUME: %1</translation>
+      <translation>VOLUME: %1%</translation>
     </message>
     <message>
       <location filename="../vita3k/gui-qt/src/main_window.cpp" line="2081"/>
